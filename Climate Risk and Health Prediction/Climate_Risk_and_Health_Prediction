@@ -1,0 +1,102 @@
+A Data Science and Machine Learning Project Exploring the Relationship Between Climate Conditions and Human Health
+
+Project Overview
+Climate change and environmental variability are increasingly important factors in public health research. Changes in temperature, rainfall patterns, and other climatic conditions may influence the distribution, frequency, and severity of certain health outcomes.
+
+The Climate Risk and Health Predictions project is a collaborative Data Science and Machine Learning initiative undertaken by Group 182. The project aims to investigate the relationship between climate-related variables and health outcomes through systematic data exploration, statistical analysis, and predictive modelling.
+
+Using available climate and health datasets, we intend to identify relevant patterns, examine potential associations, and develop machine learning models capable of estimating health-related risks under different climatic conditions.
+
+Our approach combines data-driven investigation, responsible model development, and evidence-based interpretation to generate meaningful insights.
+
+Project Objectives
+The project is guided by the following objectives:
+
+Data Understanding and Exploration: Examine available datasets, understand their structure, identify relevant variables, and establish their suitability for analysis.
+
+Data Cleaning and Preprocessing: Address missing observations, duplicate records, inconsistent formats, outliers, and other data quality challenges.
+
+Exploratory Data Analysis (EDA): Investigate distributions, trends, seasonal variations, and potential relationships between climate variables and health outcomes.
+
+Feature Engineering and Selection: Identify, transform, and select relevant predictive features to support effective model development.
+
+Predictive Model Development: Implement appropriate machine learning algorithms to investigate and predict selected health outcomes.
+
+Model Evaluation and Validation: Assess model performance using suitable evaluation metrics, validation techniques, and comparisons against baseline models.
+
+Interpretation and Documentation: Communicate findings, highlight limitations, and provide responsible, data-supported recommendations.
+
+Scope of Work
+
+Our investigation will focus on relevant environmental and health indicators, which may include:
+
+Climate-related variables
+
+Average, maximum, and minimum temperature.
+Rainfall and precipitation patterns.
+Seasonal and temporal variations.
+Other available environmental indicators.
+Health-related variables
+
+Reported mortality records.
+Age and gender distributions.
+Geographic and regional variations.
+Temporal patterns in health outcomes.
+The final analytical scope will depend on dataset availability, completeness, quality, and relevance.
+
+Methodology and Technical Approach
+The project will follow a structured machine learning workflow:
+
+Phase Key Activities Data Acquisition Identify and obtain relevant datasets Data Preparation Cleaning, transformation and integration Exploratory Analysis Statistical analysis and visualisation Feature Engineering Feature creation and selection Model Development Algorithm selection and training Model Evaluation Performance assessment and validation Interpretation Findings, limitations and recommendations
+
+Proposed technologies and tools:
+
+Python – Primary programming language.
+Pandas and NumPy – Data manipulation and numerical analysis.
+Matplotlib and Seaborn – Data visualisation.
+Scikit-learn – Machine learning and model evaluation.
+Jupyter Notebook – Exploratory analysis and experimentation.
+Git and GitHub – Version control and team collaboration.
+Team Collaboration and Version Control
+This project adopts a collaborative development approach in which team members work within assigned subgroups and contribute to clearly defined project activities.
+
+GitHub will serve as the central platform for collaborative development, enabling us to:
+
+Maintain a centralised repository for project resources.
+Manage source code and documentation.
+Track changes through version control.
+Coordinate contributions using branches and pull requests.
+Review code and provide constructive feedback.
+Maintain transparency and accountability throughout development.
+Each subgroup will document its activities and communicate progress to ensure consistency and alignment across the project.
+
+Repository Structure
+The repository will follow a modular structure to support organisation, reproducibility, and maintainability.
+
+climate-risk-and-health-predictions/ │ ├── data/ │ ├── raw/ │ ├── processed/ │ └── README.md │ ├── notebooks/ │ ├── 01_data_understanding.ipynb │ ├── 02_data_cleaning.ipynb │ ├── 03_exploratory_data_analysis.ipynb │ └── 04_model_development.ipynb │ ├── src/ │ ├── preprocessing.py │ ├── feature_engineering.py │ ├── train.py │ └── evaluation.py │ ├── docs/ │ ├── methodology.md │ ├── findings.md │ └── limitations.md │ ├── requirements.txt ├── .gitignore └── README.md
+
+Expected Deliverables
+At the conclusion of the project, we aim to produce:
+
+A documented and quality-checked analytical dataset.
+Exploratory data analysis with meaningful visualisations.
+Identified patterns and potential relationships between climate and health indicators.
+Trained and evaluated machine learning models.
+A comparative assessment of model performance.
+Documented findings, limitations, and recommendations.
+A reproducible GitHub repository containing project code and documentation.
+Ethical Considerations and Limitations
+Health-related predictions require careful interpretation. Our analysis will distinguish statistical associations from causal relationships and acknowledge potential biases, missing information, and limitations in the available datasets.
+
+We will prioritise responsible data handling, avoid unsupported health claims, and communicate model uncertainty transparently.
+
+Our predictive models are intended for research and educational purposes, not as substitutes for professional medical advice or established public health decision-making systems.
+
+Project Vision
+Our vision is to demonstrate how data science and machine learning can contribute to a better understanding of the relationship between environmental conditions and public health.
+
+Through collaboration, critical thinking, and practical application of analytical techniques, Group 182 aims to deliver a technically sound, transparent, and reproducible project while developing the skills required to solve real-world data challenges.
+
+Group 182 | Climate Risk and Health Predictions
+
+Learning Together. Building with Data. Creating Meaningful Impact.
